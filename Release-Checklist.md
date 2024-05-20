@@ -1,0 +1,5 @@
+- [ ] Go to the [prepare release](https://github.com/DKISTDC/dkist/actions/workflows/prepare-release.yml) action page and trigger the workflow.
+- [ ] The workflow should open a PR which contains the attrs updates and a changelog, you will need to close and reopen this PR to trigger the CI.
+- [ ] The workflow run should also draft a GitHub release.
+- [ ] Merge the PR
+- [ ] Publish the release.
